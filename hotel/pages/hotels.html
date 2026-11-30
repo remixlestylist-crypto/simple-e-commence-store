@@ -50,7 +50,6 @@
                     Home
                 </a>
             </li>
-
             <li>
                 <a
                     href="hotels.html"
@@ -886,10 +885,10 @@
         <!-- ======================================================
              HOTEL RESULTS LIST
         ======================================================= -->
-        <ul class="space-y-5">
+        <ul id="hotel-list" class="space-y-5">
 
             <!-- HOTEL 1 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-1-name"
@@ -1010,7 +1009,7 @@
 
 
             <!-- HOTEL 2 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-2-name"
@@ -1130,7 +1129,7 @@
 
 
             <!-- HOTEL 3 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-3-name"
@@ -1246,7 +1245,7 @@
 
 
             <!-- HOTEL 4 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-4-name"
@@ -1353,7 +1352,7 @@
 
 
             <!-- HOTEL 5 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-5-name"
@@ -1460,7 +1459,7 @@
 
 
             <!-- HOTEL 6 -->
-            <li>
+            <li class="hotel-card">
 
                 <article
                     aria-labelledby="hotel-6-name"
@@ -1604,6 +1603,7 @@
              PAGINATION
         ======================================================= -->
         <nav
+            id="pagination"
             aria-label="Hotel results pagination"
             class="mt-12 border-t border-stone-200 pt-8"
         >
@@ -1611,69 +1611,27 @@
             <ul class="flex flex-wrap items-center justify-center gap-2">
 
                 <li>
-                    <a
-                        href="hotels.html"
+                    <button
+                        type="button"
+                        data-prev
+                        aria-label="Previous page"
                         class="flex h-10 items-center gap-1 border border-stone-200 px-4 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
                     >
                         <i class="bx bx-chevron-left"></i>
                         Previous
-                    </a>
+                    </button>
                 </li>
-
+                <!-- Page number buttons are generated here by app.js -->
                 <li>
-                    <a
-                        href="hotels.html"
-                        aria-current="page"
-                        class="flex h-10 w-10 items-center justify-center bg-[#9c742f] text-sm font-semibold text-white"
-                    >
-                        1
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="hotels.html"
-                        class="flex h-10 w-10 items-center justify-center border border-stone-200 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
-                    >
-                        2
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="hotels.html"
-                        class="flex h-10 w-10 items-center justify-center border border-stone-200 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
-                    >
-                        3
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="hotels.html"
-                        class="flex h-10 w-10 items-center justify-center border border-stone-200 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
-                    >
-                        4
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="hotels.html"
-                        class="flex h-10 w-10 items-center justify-center border border-stone-200 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
-                    >
-                        5
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="hotels.html"
+                    <button
+                        type="button"
+                        data-next
+                        aria-label="Next page"
                         class="flex h-10 items-center gap-1 border border-stone-200 px-4 text-sm text-stone-600 transition hover:border-[#9c742f] hover:text-[#9c742f]"
                     >
                         Next
                         <i class="bx bx-chevron-right"></i>
-                    </a>
+                    </button>
                 </li>
 
             </ul>
@@ -2021,5 +1979,6 @@
 
     </div>
 </footer>
+    <script src="../app.js" defer></script>
 </body>
 </html>
