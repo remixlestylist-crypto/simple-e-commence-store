@@ -4,12 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotel | details </title>
+    <meta name="description" content="Azure Pearl Resort, North Malé Atoll, Maldives — overwater villas, infinity pools and refined island hospitality with Maison Élan.">
+    <meta property="og:title" content="Azure Pearl Resort | Maison Élan">
+    <meta property="og:description" content="A secluded island retreat where turquoise waters, refined villas, and effortless hospitality come together.">
+    <meta property="og:image" content="1images/azure.jpeg">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link
     href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
     rel="stylesheet"
 >
- <link rel="icon" href="1images/pool.jpg" type="1images/jpg">
+ <link rel="icon" href="1images/pool.jpg" type="image/jpeg">
 </head>
 <body>
     
@@ -19,6 +26,7 @@
    
    <!-- Header -->
 <header class="border-b border-stone-200 bg-[#faf9f6]">
+    <input type="checkbox" id="nav-toggle" class="peer hidden">
     <nav
         aria-label="Primary navigation"
         class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8"
@@ -50,7 +58,7 @@
 
             <li>
                 <a
-                    href="../pages/hotels.html"
+                    href="hotels.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Hotels
@@ -59,7 +67,7 @@
 
             <li>
                 <a
-                    href="../pages/hotel-details.html"
+                    href="hotel-details.html"
                   aria-current="page"
                     class="border-b border-[#a67c37] pb-2 text-xs font-semibold uppercase tracking-wider text-[#a67c37]"
                 >
@@ -69,7 +77,7 @@
 
             <li>
                 <a
-                    href="../pages/booking.html"
+                    href="booking.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Offers
@@ -78,7 +86,7 @@
 
             <li>
                 <a
-                    href="../pages/contact.html"
+                    href="contact.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Contact
@@ -86,11 +94,23 @@
             </li>
         </ul>
 
+        <!-- Mobile menu button -->
+        <li class="lg:hidden">
+            <label
+                for="nav-toggle"
+                tabindex="0"
+                role="button"
+                aria-label="Open navigation menu"
+                class="flex cursor-pointer items-center justify-center text-2xl text-stone-700"
+            >
+                <i class="bx bx-menu" aria-hidden="true"></i>
+            </label>
+        </li>
         <!-- Header Actions -->
         <ul class="flex items-center gap-5">
            <li>
     <a
-        href="#sign-in"
+        aria-hidden="true"
         aria-label="Sign in"
         class="hidden items-center justify-center text-xl text-stone-700 transition hover:text-[#a67c37] sm:inline-flex"
     >
@@ -102,7 +122,7 @@
 </li>
             <li>
                 <a
-                    href="../pages/booking.html"
+                    href="booking.html"
                     class="inline-flex items-center justify-center bg-[#a67c37] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#8d682e]"
                 >
                     Book Your Stay
@@ -110,18 +130,64 @@
             </li>
         </ul>
     </nav>
+<!-- Mobile navigation panel -->
+<ul
+    aria-label="Mobile navigation"
+    class="hidden flex-col gap-4 border-t border-stone-200 bg-[#faf9f6] px-6 py-5 peer-checked:flex lg:hidden"
+>
+    <li>
+        <a
+            href="../index.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Home
+        </a>
+    </li>
+    <li>
+        <a
+            href="hotels.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Hotels
+        </a>
+    </li>
+    <li>
+        <a
+            href="hotel-details.html" aria-current="page"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Experiences
+        </a>
+    </li>
+    <li>
+        <a
+            href="booking.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Offers
+        </a>
+    </li>
+    <li>
+        <a
+            href="contact.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Contact
+        </a>
+    </li>
+</ul>
 </header>
 <main class="bg-[#f8f7f4]">
 
     <!-- ==========================================================
          HOTEL HERO
     =========================================================== -->
-    <section class="relative isolate overflow-hidden">
+    <div class="relative isolate overflow-hidden">
 
         <img
-            src="images/azure-pearl-aerial.jpg"
+            src="1images/azure.jpeg"
             alt="Azure Pearl Resort surrounded by turquoise Maldivian waters"
-            class="absolute inset-0 -z-20 h-full w-full object-cover"
+            width="736" height="736" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover"
         >
 
         <span
@@ -143,7 +209,7 @@
             <ul class="flex items-center gap-3 text-xs text-stone-500">
 
                 <li>
-                    <a href="index.html" class="transition hover:text-stone-900">
+                    <a href="../index.html" class="transition hover:text-stone-900">
                         Home
                     </a>
                 </li>
@@ -172,7 +238,7 @@
             class="mx-auto flex min-h-[430px] max-w-[1440px] items-center px-6 pb-32 pt-12 lg:px-8"
         >
 
-            <section class="max-w-xl">
+            <div class="max-w-xl">
 
                 <p class="mb-4 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9b6b2f]">
                     Luxury Island Resort
@@ -219,7 +285,7 @@
                     an unforgettable Maldivian escape.
                 </p>
 
-            </section>
+            </div>
 
         </section>
 
@@ -230,19 +296,19 @@
             class="relative mx-auto -mt-20 max-w-[1440px] px-6 pb-6 lg:px-8"
         >
 
-            <section class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+            <div class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
 
                 <figure class="group">
 
-                    <section class="h-32 overflow-hidden rounded-sm">
+                    <div class="h-32 overflow-hidden rounded-sm">
 
                         <img
-                            src="images/azure-pearl-aerial.jpg"
+                            src="1images/azure.jpeg"
                             alt="Azure Pearl Resort from above"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                            width="736" height="736" loading="lazy" class="h-full w-full object-cover transition duration-500 [@media(hover:hover)]:group-[@media(hover:hover)]:hover:scale-105"
                         >
 
-                    </section>
+                    </div>
 
                     <figcaption class="pt-2 text-center text-[10px] text-stone-600">
                         Azure Pearl Resort from above
@@ -253,15 +319,15 @@
 
                 <figure class="group">
 
-                    <section class="h-32 overflow-hidden rounded-sm">
+                    <div class="h-32 overflow-hidden rounded-sm">
 
                         <img
-                            src="images/azure-pearl-ocean-villa.jpg"
+                            src="1images/hotel2.jpeg"
                             alt="Private ocean villa"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                            width="720" height="900" loading="lazy" class="h-full w-full object-cover transition duration-500 [@media(hover:hover)]:group-[@media(hover:hover)]:hover:scale-105"
                         >
 
-                    </section>
+                    </div>
 
                     <figcaption class="pt-2 text-center text-[10px] text-stone-600">
                         Private Ocean Villa
@@ -272,15 +338,15 @@
 
                 <figure class="group">
 
-                    <section class="h-32 overflow-hidden rounded-sm">
+                    <div class="h-32 overflow-hidden rounded-sm">
 
                         <img
-                            src="images/azure-pearl-bedroom.jpg"
+                            src="1images/room.jpg"
                             alt="Villa bedroom"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                            width="960" height="1200" loading="lazy" class="h-full w-full object-cover transition duration-500 [@media(hover:hover)]:group-[@media(hover:hover)]:hover:scale-105"
                         >
 
-                    </section>
+                    </div>
 
                     <figcaption class="pt-2 text-center text-[10px] text-stone-600">
                         Villa Bedroom
@@ -291,15 +357,15 @@
 
                 <figure class="group">
 
-                    <section class="h-32 overflow-hidden rounded-sm">
+                    <div class="h-32 overflow-hidden rounded-sm">
 
                         <img
-                            src="images/azure-pearl-infinity-pool.jpg"
+                            src="1images/pool.jpg"
                             alt="Infinity pool"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                            width="800" height="533" loading="lazy" class="h-full w-full object-cover transition duration-500 [@media(hover:hover)]:group-[@media(hover:hover)]:hover:scale-105"
                         >
 
-                    </section>
+                    </div>
 
                     <figcaption class="pt-2 text-center text-[10px] text-stone-600">
                         Infinity Pool
@@ -310,15 +376,15 @@
 
                 <figure class="group">
 
-                    <section class="h-32 overflow-hidden rounded-sm">
+                    <div class="h-32 overflow-hidden rounded-sm">
 
                         <img
-                            src="images/azure-pearl-restaurant.jpg"
+                            src="1images/private-dining.jpg"
                             alt="Beachfront restaurant"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                            loading="lazy" width="675" height="1200" class="h-full w-full object-cover transition duration-500 [@media(hover:hover)]:group-[@media(hover:hover)]:hover:scale-105"
                         >
 
-                    </section>
+                    </div>
 
                     <figcaption class="pt-2 text-center text-[10px] text-stone-600">
                         Beachfront Restaurant
@@ -333,10 +399,10 @@
                 >
 
                     <img
-                        src="images/azure-pearl-ocean-villa.jpg"
+                        src="1images/hotel2.jpeg"
                         alt=""
                         aria-hidden="true"
-                        class="absolute inset-0 h-full w-full object-cover"
+                        width="720" height="900" loading="lazy" class="absolute inset-0 h-full w-full object-cover"
                     >
 
                     <span class="absolute inset-0 bg-stone-950/75"></span>
@@ -351,31 +417,31 @@
 
                 </a>
 
-            </section>
+            </div>
 
         </section>
 
-    </section>
+    </div>
 
 
     <!-- ==========================================================
          MAIN CONTENT + SIDEBAR
     =========================================================== -->
-    <section class="mx-auto max-w-[1440px] px-6 pb-10 lg:px-8">
+    <div class="mx-auto max-w-[1440px] px-6 pb-10 lg:px-8">
 
-        <section class="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_380px]">
+        <div class="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_380px]">
 
 
             <!-- ==================================================
                  LEFT CONTENT
             =================================================== -->
-            <section class="min-w-0 space-y-4">
+            <div class="min-w-0 space-y-4">
 
 
                 <!-- About + Highlights -->
-                <section class="grid overflow-hidden rounded-md border border-stone-200 bg-white lg:grid-cols-[1.2fr_0.8fr]">
+                <div class="grid overflow-hidden rounded-md border border-stone-200 bg-white lg:grid-cols-[1.2fr_0.8fr]">
 
-                    <section class="p-6 sm:p-8">
+                    <div class="p-6 sm:p-8">
 
                         <h2 class="font-serif text-2xl text-stone-900">
                             About Azure Pearl Resort
@@ -401,10 +467,10 @@
                             and ocean experiences create an unforgettable escape.
                         </p>
 
-                    </section>
+                    </div>
 
 
-                    <section class="border-t border-stone-200 p-6 lg:border-l lg:border-t-0">
+                    <div class="border-t border-stone-200 p-6 lg:border-l lg:border-t-0">
 
                         <h3 class="font-serif text-lg text-stone-900">
                             Resort Highlights
@@ -454,13 +520,13 @@
 
                         </ul>
 
-                    </section>
+                    </div>
 
-                </section>
+                </div>
 
 
                 <!-- Amenities -->
-                <section class="overflow-hidden rounded-md border border-stone-200 bg-white">
+                <div class="overflow-hidden rounded-md border border-stone-200 bg-white">
 
                     <header class="border-b border-stone-200 px-6 py-5">
 
@@ -471,7 +537,7 @@
                     </header>
 
 
-                    <section class="grid sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4">
 
                         <article class="border-b border-stone-200 p-6 lg:border-b-0 lg:border-r">
 
@@ -609,13 +675,13 @@
 
                         </article>
 
-                    </section>
+                    </div>
 
-                </section>
+                </div>
 
 
                 <!-- Rooms -->
-                <section class="rounded-md border border-stone-200 bg-white p-6 sm:p-8">
+                <div class="rounded-md border border-stone-200 bg-white p-6 sm:p-8">
 
                     <header>
 
@@ -632,7 +698,7 @@
                     </header>
 
 
-                    <section class="mt-6 grid gap-4 md:grid-cols-3">
+                    <div class="mt-6 grid gap-4 md:grid-cols-3">
 
 
                         <!-- Room 1 -->
@@ -641,14 +707,14 @@
                             <figure class="h-36 overflow-hidden">
 
                                 <img
-                                    src="images/room-ocean-view-villa.jpg"
+                                    src="1images/room.jpg"
                                     alt="Ocean View Villa"
-                                    class="h-full w-full object-cover"
+                                    width="960" height="1200" loading="lazy" class="h-full w-full object-cover"
                                 >
 
                             </figure>
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-lg text-stone-900">
                                     Ocean View Villa
@@ -705,7 +771,7 @@
 
                                 </footer>
 
-                            </section>
+                            </div>
 
                         </article>
 
@@ -716,14 +782,14 @@
                             <figure class="h-36 overflow-hidden">
 
                                 <img
-                                    src="images/room-overwater-villa.jpg"
+                                    src="1images/hotel2.jpeg"
                                     alt="Overwater Villa"
-                                    class="h-full w-full object-cover"
+                                    width="720" height="900" loading="lazy" class="h-full w-full object-cover"
                                 >
 
                             </figure>
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-lg text-stone-900">
                                     Overwater Villa
@@ -780,7 +846,7 @@
 
                                 </footer>
 
-                            </section>
+                            </div>
 
                         </article>
 
@@ -791,14 +857,14 @@
                             <figure class="h-36 overflow-hidden">
 
                                 <img
-                                    src="images/room-presidential-ocean-residence.jpg"
+                                    src="1images/room.jpg"
                                     alt="Presidential Ocean Residence"
-                                    class="h-full w-full object-cover"
+                                    width="960" height="1200" loading="lazy" class="h-full w-full object-cover"
                                 >
 
                             </figure>
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-lg leading-tight text-stone-900">
                                     Presidential Ocean Residence
@@ -855,34 +921,34 @@
 
                                 </footer>
 
-                            </section>
+                            </div>
 
                         </article>
 
-                    </section>
+                    </div>
 
-                </section>
+                </div>
 
 
                 <!-- Experience -->
-                <section class="rounded-md border border-stone-200 bg-white p-6 sm:p-8">
+                <div class="rounded-md border border-stone-200 bg-white p-6 sm:p-8">
 
                     <h2 class="font-serif text-2xl text-stone-900">
                         The Azure Pearl experience
                     </h2>
 
-                    <section class="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                    <div class="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
 
 
                         <article class="overflow-hidden rounded border border-stone-200">
 
                             <img
-                                src="images/experience-private-dining.jpg"
+                                src="1images/private-dining.jpg"
                                 alt="Private Island Dining"
-                                class="h-32 w-full object-cover"
+                                loading="lazy" width="675" height="1200" class="h-32 w-full object-cover"
                             >
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-base text-stone-900">
                                     Private Island Dining
@@ -892,7 +958,7 @@
                                     Enjoy unforgettable dinners prepared by our chefs beside the ocean.
                                 </p>
 
-                            </section>
+                            </div>
 
                         </article>
 
@@ -900,12 +966,12 @@
                         <article class="overflow-hidden rounded border border-stone-200">
 
                             <img
-                                src="images/experience-wellness-spa.jpg"
+                                src="1images/sunset.jpg"
                                 alt="Wellness and Spa"
-                                class="h-32 w-full object-cover"
+                                width="960" height="1200" loading="lazy" class="h-32 w-full object-cover"
                             >
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-base text-stone-900">
                                     Wellness &amp; Spa
@@ -915,7 +981,7 @@
                                     Restore your balance with personalized Maldivian-inspired treatments.
                                 </p>
 
-                            </section>
+                            </div>
 
                         </article>
 
@@ -923,12 +989,12 @@
                         <article class="overflow-hidden rounded border border-stone-200">
 
                             <img
-                                src="images/oceanadve.jpg"
+                                src="1images/oceanadve.jpg"
                                 alt="Ocean Adventures"
-                                class="h-32 w-full object-cover"
+                                width="1200" height="800" loading="lazy" class="h-32 w-full object-cover"
                             >
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-base text-stone-900">
                                     Ocean Adventures
@@ -938,7 +1004,7 @@
                                     Explore coral reefs and discover marine life beneath the Indian Ocean.
                                 </p>
 
-                            </section>
+                            </div>
 
                         </article>
 
@@ -948,10 +1014,10 @@
                             <img
                                 src="1images/sunset.jpg"
                                 alt="Sunset Experiences"
-                                class="h-32 w-full object-cover"
+                                width="960" height="1200" loading="lazy" class="h-32 w-full object-cover"
                             >
 
-                            <section class="p-4">
+                            <div class="p-4">
 
                                 <h3 class="font-serif text-base text-stone-900">
                                     Sunset Experiences
@@ -961,21 +1027,21 @@
                                     Sail into the sunset aboard a private yacht.
                                 </p>
 
-                            </section>
+                            </div>
 
                         </article>
 
-                    </section>
+                    </div>
 
-                </section>
+                </div>
 
 
                 <!-- Location + Policies -->
-                <section class="grid overflow-hidden rounded-md border border-stone-200 bg-white lg:grid-cols-[1.2fr_0.8fr]">
+                <div class="grid overflow-hidden rounded-md border border-stone-200 bg-white lg:grid-cols-[1.2fr_0.8fr]">
 
 
                     <!-- Location -->
-                    <section class="p-6 sm:p-8">
+                    <div class="p-6 sm:p-8">
 
                         <h2 class="font-serif text-2xl text-stone-900">
                             Where you'll stay
@@ -996,28 +1062,28 @@
                             <img
                                 src="1images/azure.jpeg"
                                 alt="Map showing Azure Pearl Resort"
-                                class="aspect-[16/7] w-full object-cover"
+                                width="736" height="736" loading="lazy" class="aspect-[16/7] w-full object-cover"
                             >
 
                         </figure>
 
-                    </section>
+                    </div>
 
 
                     <!-- Policies -->
-                    <section class="border-t border-stone-200 p-6 sm:p-8 lg:border-l lg:border-t-0">
+                    <div class="border-t border-stone-200 p-6 sm:p-8 lg:border-l lg:border-t-0">
 
                         <h2 class="font-serif text-2xl text-stone-900">
                             Before you stay
                         </h2>
 
-                        <section class="mt-6 grid gap-5 text-[10px] text-stone-600">
+                        <div class="mt-6 grid gap-5 text-[10px] text-stone-600">
 
                             <article class="flex gap-3">
 
                                 <i class="bx bx-calendar text-lg text-[#9b6b2f]"></i>
 
-                                <section>
+                                <div>
                                     <h3 class="font-medium text-stone-800">
                                         Check-in &amp; Check-out
                                     </h3>
@@ -1026,7 +1092,7 @@
                                         Check-in: From 2:00 PM<br>
                                         Check-out: Before 12:00 PM
                                     </p>
-                                </section>
+                                </div>
 
                             </article>
 
@@ -1035,7 +1101,7 @@
 
                                 <i class="bx bx-calendar-x text-lg text-[#9b6b2f]"></i>
 
-                                <section>
+                                <div>
                                     <h3 class="font-medium text-stone-800">
                                         Cancellation
                                     </h3>
@@ -1043,7 +1109,7 @@
                                     <p class="mt-1 leading-5">
                                         Free cancellation up to 7 days before arrival.
                                     </p>
-                                </section>
+                                </div>
 
                             </article>
 
@@ -1052,7 +1118,7 @@
 
                                 <i class="bx bx-heart text-lg text-[#9b6b2f]"></i>
 
-                                <section>
+                                <div>
                                     <h3 class="font-medium text-stone-800">
                                         Pets
                                     </h3>
@@ -1060,7 +1126,7 @@
                                     <p class="mt-1 leading-5">
                                         Pets are not permitted.
                                     </p>
-                                </section>
+                                </div>
 
                             </article>
 
@@ -1069,7 +1135,7 @@
 
                                 <i class="bx bx-credit-card text-lg text-[#9b6b2f]"></i>
 
-                                <section>
+                                <div>
                                     <h3 class="font-medium text-stone-800">
                                         Payment
                                     </h3>
@@ -1077,17 +1143,17 @@
                                     <p class="mt-1 leading-5">
                                         Major credit and debit cards are accepted.
                                     </p>
-                                </section>
+                                </div>
 
                             </article>
 
-                        </section>
+                        </div>
 
-                    </section>
+                    </div>
 
-                </section>
+                </div>
 
-            </section>
+            </div>
 
 
             <!-- ==================================================
@@ -1097,7 +1163,7 @@
 
 
                 <!-- Booking -->
-                <section class="rounded-md border border-stone-200 bg-white p-6">
+                <div class="rounded-md border border-stone-200 bg-white p-6">
 
                     <h2 class="font-serif text-2xl text-stone-900">
                         Ready for your escape?
@@ -1118,7 +1184,7 @@
                         class="mt-6 space-y-4"
                     >
 
-                        <section>
+                        <div>
 
                             <label
                                 for="booking-check-in"
@@ -1127,7 +1193,7 @@
                                 Check-in
                             </label>
 
-                            <section class="relative">
+                            <div class="relative">
 
                                 <input
                                     type="date"
@@ -1138,12 +1204,12 @@
 
                                 <i class="bx bx-calendar absolute right-3 top-5 text-stone-400"></i>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section>
+                        <div>
 
                             <label
                                 for="booking-check-out"
@@ -1152,7 +1218,7 @@
                                 Check-out
                             </label>
 
-                            <section class="relative">
+                            <div class="relative">
 
                                 <input
                                     type="date"
@@ -1163,12 +1229,12 @@
 
                                 <i class="bx bx-calendar absolute right-3 top-5 text-stone-400"></i>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section>
+                        <div>
 
                             <label
                                 for="booking-guests"
@@ -1188,10 +1254,10 @@
                                 <option value="4">4 Guests</option>
                             </select>
 
-                        </section>
+                        </div>
 
 
-                        <section>
+                        <div>
 
                             <label
                                 for="booking-room"
@@ -1218,7 +1284,7 @@
                                 </option>
                             </select>
 
-                        </section>
+                        </div>
 
 
                         <button
@@ -1255,7 +1321,7 @@
 
                     </ul>
 
-                </section>
+                </div>
 
 
                 <!-- Reviews -->
@@ -1269,7 +1335,7 @@
                     </h2>
 
 
-                    <section class="mt-4 flex items-center gap-3">
+                    <div class="mt-4 flex items-center gap-3">
 
                         <span class="font-serif text-3xl text-stone-900">
                             4.9
@@ -1287,93 +1353,93 @@
                             <i class="bx bxs-star"></i>
                         </span>
 
-                    </section>
+                    </div>
 
                     <p class="mt-1 text-[10px] text-stone-500">
                         (128 reviews)
                     </p>
 
 
-                    <section class="mt-6 space-y-4 text-[10px]">
+                    <div class="mt-6 space-y-4 text-[10px]">
 
-                        <section class="flex items-center justify-between gap-4">
+                        <div class="flex items-center justify-between gap-4">
 
                             <span class="text-stone-600">Cleanliness</span>
 
-                            <section class="flex items-center gap-3">
+                            <div class="flex items-center gap-3">
 
                                 <span class="h-[2px] w-16 bg-[#9b6b2f]"></span>
 
                                 <span>4.9</span>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section class="flex items-center justify-between gap-4">
+                        <div class="flex items-center justify-between gap-4">
 
                             <span class="text-stone-600">Service</span>
 
-                            <section class="flex items-center gap-3">
+                            <div class="flex items-center gap-3">
 
                                 <span class="h-[2px] w-20 bg-[#9b6b2f]"></span>
 
                                 <span>5.0</span>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section class="flex items-center justify-between gap-4">
+                        <div class="flex items-center justify-between gap-4">
 
                             <span class="text-stone-600">Location</span>
 
-                            <section class="flex items-center gap-3">
+                            <div class="flex items-center gap-3">
 
                                 <span class="h-[2px] w-16 bg-[#9b6b2f]"></span>
 
                                 <span>4.9</span>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section class="flex items-center justify-between gap-4">
+                        <div class="flex items-center justify-between gap-4">
 
                             <span class="text-stone-600">Comfort</span>
 
-                            <section class="flex items-center gap-3">
+                            <div class="flex items-center gap-3">
 
                                 <span class="h-[2px] w-14 bg-[#9b6b2f]"></span>
 
                                 <span>4.8</span>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
 
-                        <section class="flex items-center justify-between gap-4">
+                        <div class="flex items-center justify-between gap-4">
 
                             <span class="text-stone-600">Value</span>
 
-                            <section class="flex items-center gap-3">
+                            <div class="flex items-center gap-3">
 
                                 <span class="h-[2px] w-12 bg-[#9b6b2f]"></span>
 
                                 <span>4.7</span>
 
-                            </section>
+                            </div>
 
-                        </section>
+                        </div>
 
-                    </section>
+                    </div>
 
 
-                    <section class="mt-6 space-y-5 border-t border-stone-200 pt-6">
+                    <div class="mt-6 space-y-5 border-t border-stone-200 pt-6">
 
 
                         <article>
@@ -1446,21 +1512,21 @@
 
                         </article>
 
-                    </section>
+                    </div>
 
                 </section>
 
             </aside>
 
-        </section>
+        </div>
 
-    </section>
+    </div>
 
 
     <!-- ==========================================================
          RELATED HOTELS
     =========================================================== -->
-    <section class="mx-auto max-w-[1440px] px-6 pb-16 lg:px-8">
+    <div class="mx-auto max-w-[1440px] px-6 pb-16 lg:px-8">
 
         <header class="mb-6 flex items-center justify-between">
 
@@ -1490,12 +1556,12 @@
                         <img
                             src="1images/RM.jpg"
                             alt="The Grand Aurelia"
-                            class="h-full w-full object-cover"
+                            width="1200" height="800" loading="lazy" class="h-full w-full object-cover"
                         >
 
                     </figure>
 
-                    <section class="flex flex-1 flex-col p-4">
+                    <div class="flex flex-1 flex-col p-4">
 
                         <p class="text-[9px] text-stone-500">
                             Dubai, UAE
@@ -1509,7 +1575,7 @@
                             ★★★★★ 4.8
                         </p>
 
-                        <section class="mt-auto flex items-center justify-between pt-4">
+                        <div class="mt-auto flex items-center justify-between pt-4">
 
                             <p class="text-[9px] text-stone-500">
                                 From
@@ -1526,9 +1592,9 @@
                                 View Hotel
                             </a>
 
-                        </section>
+                        </div>
 
-                    </section>
+                    </div>
 
                 </article>
 
@@ -1544,12 +1610,12 @@
                         <img
                             src="1images/cA.jpg"
                             alt="Cape Azure Lodge"
-                            class="h-full w-full object-cover"
+                            width="1200" height="797" loading="lazy" class="h-full w-full object-cover"
                         >
 
                     </figure>
 
-                    <section class="flex flex-1 flex-col p-4">
+                    <div class="flex flex-1 flex-col p-4">
 
                         <p class="text-[9px] text-stone-500">
                             Cape Town, South Africa
@@ -1563,7 +1629,7 @@
                             ★★★★★ 4.8
                         </p>
 
-                        <section class="mt-auto flex items-center justify-between pt-4">
+                        <div class="mt-auto flex items-center justify-between pt-4">
 
                             <p class="text-[9px] text-stone-500">
                                 From
@@ -1580,9 +1646,9 @@
                                 View Hotel
                             </a>
 
-                        </section>
+                        </div>
 
-                    </section>
+                    </div>
 
                 </article>
 
@@ -1598,12 +1664,12 @@
                         <img
                             src="1images/pool.jpg"
                             alt="Amalfi Grand Estate"
-                            class="h-full w-full object-cover"
+                            width="800" height="533" loading="lazy" class="h-full w-full object-cover"
                         >
 
                     </figure>
 
-                    <section class="flex flex-1 flex-col p-4">
+                    <div class="flex flex-1 flex-col p-4">
 
                         <p class="text-[9px] text-stone-500">
                             Amalfi Coast, Italy
@@ -1617,7 +1683,7 @@
                             ★★★★★ 4.9
                         </p>
 
-                        <section class="mt-auto flex items-center justify-between pt-4">
+                        <div class="mt-auto flex items-center justify-between pt-4">
 
                             <p class="text-[9px] text-stone-500">
                                 From
@@ -1634,9 +1700,9 @@
                                 View Hotel
                             </a>
 
-                        </section>
+                        </div>
 
-                    </section>
+                    </div>
 
                 </article>
 
@@ -1644,24 +1710,24 @@
 
         </ul>
 
-    </section>
+    </div>
 
 </main>
 
 
    <!-- Footer -->
 <footer class="bg-[#151515] px-6 py-8 text-stone-300 lg:px-8 lg:py-10">
-    <section class="mx-auto max-w-7xl">
+    <div class="mx-auto max-w-7xl">
 
         <!-- Footer Content -->
-        <section
+        <div
             class="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.2fr] lg:gap-6"
         >
 
             <!-- Brand -->
-            <section>
+            <div>
                 <a
-                    href="index.html"
+                    href="../index.html"
                     class="inline-block"
                 >
                     <i
@@ -1692,7 +1758,7 @@
                     <ul class="flex items-center gap-4">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Instagram"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1705,7 +1771,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Facebook"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1718,7 +1784,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Pinterest"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1731,7 +1797,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="YouTube"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1743,11 +1809,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Explore -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Explore
                 </h2>
@@ -1759,7 +1825,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="../index2.html"
+                                href="../index.html"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Home
@@ -1786,7 +1852,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Offers
@@ -1803,11 +1869,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Company -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Company
                 </h2>
@@ -1819,7 +1885,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 About Us
@@ -1828,7 +1894,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Careers
@@ -1837,7 +1903,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Press
@@ -1846,7 +1912,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Sustainability
@@ -1855,7 +1921,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Terms &amp; Conditions
@@ -1863,11 +1929,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Support -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Support
                 </h2>
@@ -1879,7 +1945,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Help Center
@@ -1906,7 +1972,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Privacy Policy
@@ -1914,11 +1980,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Contact -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Contact
                 </h2>
@@ -1970,19 +2036,19 @@
                     </p>
 
                 </address>
-            </section>
+            </div>
 
-        </section>
+        </div>
 
 
         <!-- Copyright -->
-        <section class="mt-7">
+        <div class="mt-7">
             <p class="text-center text-[10px] text-stone-500">
                 © 2026 Maison Élan. All rights reserved.
             </p>
-        </section>
+        </div>
 
-    </section>
+    </div>
 </footer>
 </body>
 </html>

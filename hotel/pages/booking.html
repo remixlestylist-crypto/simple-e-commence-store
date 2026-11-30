@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Booking  | Section</title>
+    <meta name="description" content="Book your stay with Maison Élan — best-rate guarantee, flexible cancellation and exclusive member offers.">
+    <meta property="og:title" content="Book Your Stay | Maison Élan">
+    <meta property="og:description" content="Book your luxury stay with flexible cancellation and exclusive offers.">
+    <meta property="og:image" content="1images/pool.jpg">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link
     href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
@@ -17,13 +24,14 @@
     
    <!-- Header -->
 <header class="border-b border-stone-200 bg-[#faf9f6]">
+    <input type="checkbox" id="nav-toggle" class="peer hidden">
     <nav
         aria-label="Primary navigation"
         class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8"
     >
         <!-- Brand -->
         <a
-            href="../index2.html"
+            href="../index.html"
             class="flex shrink-0 flex-col"
         >
             <span class="font-serif text-xl font-semibold tracking-[0.2em] text-stone-900">
@@ -39,7 +47,7 @@
         <ul class="hidden items-center gap-8 lg:flex">
             <li>
                 <a
-                    href="../index2.html"
+                    href="../index.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Home
@@ -48,7 +56,7 @@
 
             <li>
                 <a
-                    href="../pages/hotels.html"
+                    href="hotels.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Hotels
@@ -58,7 +66,7 @@
 
                         <li>
                             <a
-                                href="../pages/hotel-details.html"
+                                href="hotel-details.html"
                              class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                                 Experiences
@@ -68,7 +76,7 @@
 
             <li>
                 <a
-                    href="../pages/booking.html" 
+                    href="booking.html" 
                    aria-current="page"
                     class="border-b border-[#a67c37] pb-2 text-xs font-semibold uppercase tracking-wider text-[#a67c37]"
                 >
@@ -78,7 +86,7 @@
 
             <li>
                 <a
-                    href="../pages/contact.html"
+                    href="contact.html"
                     class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
                 >
                     Contact
@@ -86,11 +94,23 @@
             </li>
         </ul>
 
+        <!-- Mobile menu button -->
+        <li class="lg:hidden">
+            <label
+                for="nav-toggle"
+                tabindex="0"
+                role="button"
+                aria-label="Open navigation menu"
+                class="flex cursor-pointer items-center justify-center text-2xl text-stone-700"
+            >
+                <i class="bx bx-menu" aria-hidden="true"></i>
+            </label>
+        </li>
         <!-- Header Actions -->
         <ul class="flex items-center gap-5">
            <li>
     <a
-        href="#sign-in"
+        aria-hidden="true"
         aria-label="Sign in"
         class="hidden items-center justify-center text-xl text-stone-700 transition hover:text-[#a67c37] sm:inline-flex"
     >
@@ -110,6 +130,52 @@
             </li>
         </ul>
     </nav>
+<!-- Mobile navigation panel -->
+<ul
+    aria-label="Mobile navigation"
+    class="hidden flex-col gap-4 border-t border-stone-200 bg-[#faf9f6] px-6 py-5 peer-checked:flex lg:hidden"
+>
+    <li>
+        <a
+            href="../index.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Home
+        </a>
+    </li>
+    <li>
+        <a
+            href="hotels.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Hotels
+        </a>
+    </li>
+    <li>
+        <a
+            href="hotel-details.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Experiences
+        </a>
+    </li>
+    <li>
+        <a
+            href="booking.html" aria-current="page"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Offers
+        </a>
+    </li>
+    <li>
+        <a
+            href="contact.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
+        >
+            Contact
+        </a>
+    </li>
+</ul>
 </header>
 
 <main>
@@ -119,7 +185,7 @@
     class="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start lg:gap-12 lg:px-8 lg:py-24"
 >
     <!-- Reservation Form Area -->
-    <section>
+    <div>
         <header class="border-b border-stone-200 pb-8">
             <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#a67c37]">
                 Complete your booking
@@ -401,7 +467,7 @@
                         Bed preference
                     </legend>
 
-                    <section class="mt-4 grid gap-4 sm:grid-cols-2">
+                    <div class="mt-4 grid gap-4 sm:grid-cols-2">
                         <p class="flex items-center gap-3 border border-stone-200 bg-[#faf9f6] p-4">
                             <input
                                 type="radio"
@@ -436,7 +502,7 @@
                                 Twin Beds
                             </label>
                         </p>
-                    </section>
+                    </div>
                 </fieldset>
 
                 <fieldset class="mt-7">
@@ -544,7 +610,7 @@
                         Airport transfer
                     </legend>
 
-                    <section class="mt-4 space-y-3">
+                    <div class="mt-4 space-y-3">
                         <p class="flex items-center gap-3 border border-stone-200 bg-[#faf9f6] p-4">
                             <input
                                 type="radio"
@@ -579,7 +645,7 @@
                                 No, I'll arrange my own transportation
                             </label>
                         </p>
-                    </section>
+                    </div>
                 </fieldset>
             </section>
 
@@ -603,7 +669,7 @@
                         Choose your payment method
                     </legend>
 
-                    <section class="mt-4 grid gap-3">
+                    <div class="mt-4 grid gap-3">
                         <p class="flex items-center gap-3 border border-stone-200 bg-[#faf9f6] p-4">
                             <input
                                 type="radio"
@@ -655,7 +721,7 @@
                                 Pay at Property
                             </label>
                         </p>
-                    </section>
+                    </div>
                 </fieldset>
             </section>
 
@@ -843,7 +909,7 @@
                 </p>
             </section>
         </form>
-    </section>
+    </div>
 
 
     <!-- Booking Summary -->
@@ -851,7 +917,7 @@
         aria-labelledby="summary-heading"
         class="lg:sticky lg:top-8"
     >
-        <section class="overflow-hidden border border-stone-200 bg-white">
+        <div class="overflow-hidden border border-stone-200 bg-white">
             <header class="border-b border-stone-200 bg-[#f4f1eb] px-6 py-6">
                 <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#a67c37]">
                     Booking summary
@@ -872,7 +938,7 @@
                     <img
                         src="1images/RM.jpg"
                         alt="Azure Pearl Resort surrounded by turquoise Maldivian waters"
-                        class="h-48 w-full object-cover"
+                        width="1200" height="800" loading="lazy" class="h-48 w-full object-cover"
                     >
 
                     <figcaption class="sr-only">
@@ -960,7 +1026,7 @@
 
 
             <!-- Stay Dates -->
-            <section class="border-b border-stone-200 p-6">
+            <div class="border-b border-stone-200 p-6">
                 <header>
                     <h2
                         id="stay-dates-heading"
@@ -991,11 +1057,11 @@
                         5 nights
                     </dd>
                 </dl>
-            </section>
+            </div>
 
 
             <!-- Price Breakdown -->
-            <section class="border-b border-stone-200 p-6">
+            <div class="border-b border-stone-200 p-6">
                 <header>
                     <h2
                         id="price-details-heading"
@@ -1034,7 +1100,7 @@
                         $3,290
                     </dd>
                 </dl>
-            </section>
+            </div>
 
 
             <!-- Cancellation Information -->
@@ -1066,7 +1132,7 @@
 
 
             <!-- Trust Information -->
-            <section class="border-b border-stone-200 p-6">
+            <div class="border-b border-stone-200 p-6">
                 <header>
                     <h2
                         id="trust-information-heading"
@@ -1097,7 +1163,7 @@
                         Free cancellation on selected rooms
                     </li>
                 </ul>
-            </section>
+            </div>
 
 
             <!-- Need Help -->
@@ -1142,7 +1208,7 @@
 
 
             <!-- Booking Policies -->
-            <section class="p-6">
+            <div class="p-6">
                 <header>
                     <h2
                         id="booking-policies-heading"
@@ -1153,7 +1219,7 @@
                 </header>
 
                 <dl class="mt-5 space-y-4 text-xs">
-                    <section class="grid grid-cols-[100px_1fr] gap-4">
+                    <div class="grid grid-cols-[100px_1fr] gap-4">
                         <dt class="font-medium text-stone-700">
                             Check-in
                         </dt>
@@ -1161,9 +1227,9 @@
                         <dd class="text-stone-500">
                             From 2:00 PM
                         </dd>
-                    </section>
+                    </div>
 
-                    <section class="grid grid-cols-[100px_1fr] gap-4">
+                    <div class="grid grid-cols-[100px_1fr] gap-4">
                         <dt class="font-medium text-stone-700">
                             Check-out
                         </dt>
@@ -1171,9 +1237,9 @@
                         <dd class="text-stone-500">
                             Before 12:00 PM
                         </dd>
-                    </section>
+                    </div>
 
-                    <section class="grid grid-cols-[100px_1fr] gap-4">
+                    <div class="grid grid-cols-[100px_1fr] gap-4">
                         <dt class="font-medium text-stone-700">
                             Cancellation
                         </dt>
@@ -1181,9 +1247,9 @@
                         <dd class="text-stone-500">
                             Free cancellation up to 7 days before arrival.
                         </dd>
-                    </section>
+                    </div>
 
-                    <section class="grid grid-cols-[100px_1fr] gap-4">
+                    <div class="grid grid-cols-[100px_1fr] gap-4">
                         <dt class="font-medium text-stone-700">
                             Children
                         </dt>
@@ -1191,9 +1257,9 @@
                         <dd class="text-stone-500">
                             Children of all ages are welcome.
                         </dd>
-                    </section>
+                    </div>
 
-                    <section class="grid grid-cols-[100px_1fr] gap-4">
+                    <div class="grid grid-cols-[100px_1fr] gap-4">
                         <dt class="font-medium text-stone-700">
                             Pets
                         </dt>
@@ -1201,10 +1267,10 @@
                         <dd class="text-stone-500">
                             Pets are not permitted.
                         </dd>
-                    </section>
+                    </div>
                 </dl>
-            </section>
-        </section>
+            </div>
+        </div>
     </aside>
 </section>
 </main>
@@ -1212,17 +1278,17 @@
 
   <!-- Footer -->
 <footer class="bg-[#151515] px-6 py-8 text-stone-300 lg:px-8 lg:py-10">
-    <section class="mx-auto max-w-7xl">
+    <div class="mx-auto max-w-7xl">
 
         <!-- Footer Content -->
-        <section
+        <div
             class="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.2fr] lg:gap-6"
         >
 
             <!-- Brand -->
-            <section>
+            <div>
                 <a
-                    href="index.html"
+                    href="../index.html"
                     class="inline-block"
                 >
                     <i
@@ -1253,7 +1319,7 @@
                     <ul class="flex items-center gap-4">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Instagram"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1266,7 +1332,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Facebook"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1279,7 +1345,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="Pinterest"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1292,7 +1358,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 aria-label="YouTube"
                                 class="text-sm text-stone-400 transition hover:text-[#b98a32]"
                             >
@@ -1304,11 +1370,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Explore -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Explore
                 </h2>
@@ -1320,7 +1386,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="index.html"
+                                href="../index.html"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Home
@@ -1347,7 +1413,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Offers
@@ -1364,11 +1430,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Company -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Company
                 </h2>
@@ -1380,7 +1446,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 About Us
@@ -1389,7 +1455,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Careers
@@ -1398,7 +1464,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Press
@@ -1407,7 +1473,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Sustainability
@@ -1416,7 +1482,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Terms &amp; Conditions
@@ -1424,11 +1490,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Support -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Support
                 </h2>
@@ -1440,7 +1506,7 @@
                     <ul class="space-y-1.5 text-xs">
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Help Center
@@ -1467,7 +1533,7 @@
 
                         <li>
                             <a
-                                href="#"
+                                aria-hidden="true"
                                 class="transition hover:text-[#b98a32]"
                             >
                                 Privacy Policy
@@ -1475,11 +1541,11 @@
                         </li>
                     </ul>
                 </nav>
-            </section>
+            </div>
 
 
             <!-- Contact -->
-            <section>
+            <div>
                 <h2 class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#b98a32]">
                     Contact
                 </h2>
@@ -1531,19 +1597,19 @@
                     </p>
 
                 </address>
-            </section>
+            </div>
 
-        </section>
+        </div>
 
 
         <!-- Copyright -->
-        <section class="mt-7">
+        <div class="mt-7">
             <p class="text-center text-[10px] text-stone-500">
                 © 2026 Maison Élan. All rights reserved.
             </p>
-        </section>
+        </div>
 
-    </section>
+    </div>
 </footer>
 </body>
 </html>
