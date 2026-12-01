@@ -96,15 +96,11 @@
 
         <!-- Mobile menu button -->
         <li class="lg:hidden">
-            <label
-                for="nav-toggle"
-                tabindex="0"
-                role="button"
-                aria-label="Open navigation menu"
-                class="flex cursor-pointer items-center justify-center text-2xl text-stone-700"
-            >
-                <i class="bx bx-menu" aria-hidden="true"></i>
-            </label>
+            <button type="button" id="nav-toggle-btn" aria-controls="mobile-menu" aria-expanded="false"
+                        aria-label="Open navigation menu"
+                        class="flex cursor-pointer items-center justify-center text-2xl text-stone-700 lg:hidden">
+                    <i id="nav-open-icon" class="bx bx-menu" aria-hidden="true"></i>
+                </button>
         </li>
         <!-- Header Actions -->
         <ul class="flex items-center gap-5">
@@ -123,7 +119,7 @@
             <li>
                 <a
                     href="booking.html" 
-                    class="inline-flex items-center justify-center bg-[#a67c37] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#8d682e]"
+                    class="hidden lg:inline-flex items-center justify-center bg-[#a67c37] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#8d682e]"
                 >
                     Book Your Stay
                 </a>
@@ -131,49 +127,31 @@
         </ul>
     </nav>
 <!-- Mobile navigation panel -->
-<ul
-    aria-label="Mobile navigation"
-    class="hidden flex-col gap-4 border-t border-stone-200 bg-[#faf9f6] px-6 py-5 peer-checked:flex lg:hidden"
->
+<ul id="mobile-menu" aria-label="Mobile navigation"
+    class="hidden flex-col gap-1 border-t border-stone-200 bg-[#faf9f6] px-6 py-5 peer-checked:flex lg:hidden">
     <li>
-        <a
-            href="../index.html"
-            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
-        >
-            Home
-        </a>
+        <a href="../index.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37] flex min-h-[44px] items-center">Home</a>
     </li>
     <li>
-        <a
-            href="hotels.html"
-            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
-        >
-            Hotels
-        </a>
+        <a href="hotels.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37] flex min-h-[44px] items-center">Hotels</a>
     </li>
     <li>
-        <a
-            href="hotel-details.html"
-            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
-        >
-            Experiences
-        </a>
+        <a href="hotel-details.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37] flex min-h-[44px] items-center">Experiences</a>
     </li>
     <li>
-        <a
-            href="booking.html" aria-current="page"
-            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
-        >
-            Offers
-        </a>
+        <a href="booking.html" aria-current="page"
+            class="border-b border-[#a67c37] pb-2 text-xs font-semibold uppercase tracking-wider text-[#a67c37] flex min-h-[44px] items-center">Offers</a>
     </li>
     <li>
-        <a
-            href="contact.html"
-            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37]"
-        >
-            Contact
-        </a>
+        <a href="contact.html"
+            class="text-xs font-medium uppercase tracking-wider text-stone-600 transition hover:text-[#a67c37] flex min-h-[44px] items-center">Contact</a>
+    </li>
+    <li class="pt-3">
+        <a href="booking.html"
+            class="inline-flex whitespace-nowrap items-center justify-center bg-[#a67c37] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#8d682e]">Book Your Stay</a>
     </li>
 </ul>
 </header>
@@ -1611,5 +1589,7 @@
 
     </div>
 </footer>
+    <script src="../app.js" defer></script>
+    <script src="../motion.js" defer></script>
 </body>
 </html>

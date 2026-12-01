@@ -136,7 +136,62 @@ document.addEventListener('DOMContentLoaded', () => {
     initHotelPagination();
     initTestimonialCarousel();
     initNewsletterForm();
+    initMobileNav();
 });
+
+/* ============================================================
+   MOBILE NAVIGATION (all pages)
+   Works together with the CSS checkbox hack: the JS button
+   toggles the hidden #nav-toggle checkbox, updates ARIA state,
+   swaps the hamburger/X icons, and closes on link click,
+   Escape, or resize to desktop width.
+   ============================================================ */
+
+function initMobileNav() {
+    const checkbox = document.getElementById('nav-toggle');      // hidden checkbox (CSS toggle)
+    const btn = document.getElementById('nav-toggle-btn');       // visible hamburger button
+    const menu = document.getElementById('mobile-menu');         // the dropdown panel
+    if (!checkbox || !btn || !menu) return; // page without a mobile menu — do nothing
+
+    // Keep ARIA in sync with the checkbox state
+    function syncState() {
+        const open = checkbox.checked;
+        btn.setAttribute('aria-expanded', String(open));
+        btn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    }
+
+    // Close the menu automatically on scroll (mobile) — only while it's open
+    window.addEventListener('scroll', () => {
+        if (checkbox.checked) closeMenu(false);
+    }, { passive: true });
+
+    function closeMenu(focusBack) {
+        checkbox.checked = false;
+        syncState();
+        if (focusBack) btn.focus(); // focus returns to the hamburger after Escape
+    }
+
+    // Button click flips the checkbox (JS is in charge, CSS just reacts)
+    btn.addEventListener('click', () => {
+        checkbox.checked = !checkbox.checked;
+        syncState();
+    });
+
+    // Close when any link inside the menu is clicked (then follow the link)
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => closeMenu(false)));
+
+    // Close on Escape and return focus to the hamburger
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && checkbox.checked) closeMenu(true);
+    });
+
+    // Close automatically when the window is resized up to desktop width
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1024 && checkbox.checked) closeMenu(false); // lg = 1024px
+    });
+
+    syncState();
+}
 
 /* ============================================================
    HOMEPAGE — TESTIMONIAL CAROUSEL

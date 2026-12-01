@@ -1,6 +1,6 @@
 # Maison Élan — Hotel Website
 
-A multi-page luxury hotel website built with **HTML + Tailwind CSS (browser CDN) + vanilla JavaScript**. No build step required.
+A multi-page luxury hotel website built with **HTML + Tailwind CSS (browser CDN) + vanilla JavaScript**. The project also includes React, Framer Motion, and Vite for building React-powered UI.
 
 ## 📂 Project structure
 
@@ -10,6 +10,8 @@ tailwinds-site/
     ├── index.html              → Homepage (hero + search, destinations, featured hotels,
     │                             experience, offers, testimonials, newsletter)
     ├── app.js                  → ALL site JavaScript (mobile-nav is CSS-only)
+    ├── package.json            → React, Framer Motion, and Vite dependencies/scripts
+    ├── vite.config.mjs         → Vite configuration for all HTML pages
     ├── README.md               → This file
     └── pages/
         ├── hotels.html         → Hotel listing + working pagination (?page=N)
@@ -22,15 +24,22 @@ tailwinds-site/
 
 ## 🚀 Running the site
 
-The `?page=` URL feature needs a real server (not `file://`):
+Install dependencies and start the Vite development server:
 
 ```bash
 cd hotel
-python3 -m http.server 8000
-# open http://localhost:8000
+npm install
+npm run dev
 ```
 
-Or: `npx serve .`
+Vite supports the existing static pages and their `?page=` URL feature. Create React components in `.jsx` files and animate them with Framer Motion as needed. The current pages remain HTML and vanilla JavaScript.
+
+To create a production build or preview it locally:
+
+```bash
+npm run build
+npm run preview
+```
 
 ## ✨ Features
 
